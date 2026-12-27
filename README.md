@@ -119,11 +119,11 @@ KPI_Sub_Delay =
 "  |  Total Profit: " & FORMAT([Total_profit], "$#,##0,,.00M")
 ```
 ### Page 1: Executive Overview
-![Executive Overview](Images/Screenshot 2026-12-28%20004912.png)
+![Executive Overview](Images/Screenshot%202026-12-28%20004912.png)
 *Tracks overall SLA health, Revenue at Risk, shipping mode performance, and top high-risk product categories.*
 
 ### Page 2: SLA & Pareto 80/20 Deep-Dive
-![SLA and Pareto Deep-Dive](Images/Screenshot 2026-12-28%20005023.png)
+![SLA and Pareto Deep-Dive](Images/Screenshot%202026-12-28%20005023.png)
 *Dynamic DAX Pareto curve (`Cumulative Risk %`), color-coded ABC Risk tiers, and regional market comparison.*
 
 
